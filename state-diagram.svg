@@ -36,11 +36,11 @@
 
   <!-- arrow to decision -->
   <path class="edge" d="M320,208 L320,258" marker-end="url(#arrow)"/>
-  <text class="elbl" x="330" y="236">elevator approaches → read PIR sensor</text>
+  <text class="elbl" x="330" y="236">elevator approaches → check the sensor</text>
 
   <!-- Decision diamond -->
   <polygon points="320,258 450,330 320,402 190,330" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
-  <text class="diamondtxt" x="320" y="326" text-anchor="middle">Motion</text>
+  <text class="diamondtxt" x="320" y="326" text-anchor="middle">Person</text>
   <text class="diamondtxt" x="320" y="346" text-anchor="middle">detected?</text>
 
   <!-- YES branch (left) -->

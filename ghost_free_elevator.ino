@@ -12,13 +12,16 @@
  *        Blue   = person detected -> STOP
  *        Red    = no one there    -> PASS
  *
- * Parts: Arduino Uno, PIR motion sensor, push button, 3 LEDs (+330R each)
+ * Parts in this reconstruction: Arduino Uno, an on/off presence sensor,
+ *   push button, 3 LEDs (+330R each).
+ * My actual model uses an ultrasonic distance sensor; this file uses a
+ *   simple on/off sensor input to show the same stop/pass logic.
  * -------------------------------------------------------------
  */
 
 // ---- Pin assignments ----
 const int BUTTON_PIN = 2;   // floor "stop" request button
-const int PIR_PIN    = 3;   // PIR motion sensor (HIGH = motion)
+const int SENSOR_PIN = 3;   // presence sensor (HIGH = someone detected)
 const int LED_YELLOW = 11;  // requested / standby
 const int LED_BLUE   = 12;  // person waiting -> STOP
 const int LED_RED    = 13;  // empty -> PASS
@@ -40,7 +43,7 @@ void setLeds(bool y, bool b, bool r) {
 
 void setup() {
   pinMode(BUTTON_PIN, INPUT_PULLUP); // button to GND, pressed = LOW
-  pinMode(PIR_PIN, INPUT);
+  pinMode(SENSOR_PIN, INPUT);
   pinMode(LED_YELLOW, OUTPUT);
   pinMode(LED_BLUE, OUTPUT);
   pinMode(LED_RED, OUTPUT);
@@ -79,7 +82,7 @@ void loop() {
       break;
 
     case DECIDE: {
-      bool personWaiting = (digitalRead(PIR_PIN) == HIGH);
+      bool personWaiting = (digitalRead(SENSOR_PIN) == HIGH);
       if (personWaiting) {
         setLeds(false, true, false);      // Blue ON
         Serial.println("Person detected -> STOP.");
