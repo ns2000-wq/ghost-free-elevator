@@ -17,7 +17,7 @@ A motion sensor is placed above the elevator door on each requested floor. When 
 
 ## The build
 - Arduino + **PIR motion sensor** + 3 LEDs (yellow / blue / red) + a request button
-- Code: [`ghost_free_elevator.ino`](ghost_free_elevator.ino)
+- Code: [`ghost_free_elevator.ino`](ghost_free_elevator.ino) — *a reconstruction. My original 2024 sketch was lost when my laptop was reformatted, so this file re-creates the same logic. It was put together in 2026 with help from AI tools.*
 - Demo video: ▶ [Watch the demo](https://youtu.be/_DTv-Z6ttsw)
 - Original submission (Korean scan + English translation): [`original-submission.md`](original-submission.md)
 

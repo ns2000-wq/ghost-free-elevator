@@ -1,5 +1,9 @@
 /*
- * Ghost-Free Elevator  ---  Arduino reference sketch
+ * Ghost-Free Elevator  ---  Arduino sketch (reconstruction)
+ *
+ * My original 2024 sketch was lost when my laptop was reformatted.
+ * This file re-creates the same logic. It was put together in 2026
+ * with help from AI tools.
  * -------------------------------------------------------------
  * Idea: an elevator should only STOP at a requested floor if a
  * person is actually waiting there. If the floor is empty, PASS.
