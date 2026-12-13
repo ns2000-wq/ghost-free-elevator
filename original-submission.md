@@ -44,4 +44,4 @@ Searched three official databases to check whether the idea already existed:
 
 ---
 
-> *This is my own translation of my original Korean submission; the Korean scans above are the authentic documents.*
+> *This is my own translation of my original Korean submission. I used an AI tool to check my grammar. The Korean scans above are the authentic documents.*
