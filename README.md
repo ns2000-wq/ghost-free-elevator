@@ -27,6 +27,7 @@ A sensor is placed in front of the elevator door on each requested floor. When t
 - **v2:** The next year I built a **working version** with an Arduino teacher's guidance: the sensor, the three signal lights, and the stop/pass decision.
 - **What was hard:** I had never coded before. I bought an Arduino kit from a local shop and struggled just to understand how it worked. I only got it running after I found an Arduino teacher. I learned how the board works and how to wire it, and I wrote the code by following the teacher's guidance.
 - **Checking if it was new:** I searched patent/science databases (KIPRIS, national science museum). The idea came back as **"no match"** — it was new to me, and that felt great.
+- **What I found out later:** In 2026 I learned that a US patent on the same problem already existed (Otis Elevator Company, US 11,511,964 B2, granted in 2022). The databases I searched in 2024 were Korean ones. I compare that patent, and a research paper, with my model on [my portfolio page](https://ns2000-wq.github.io/portfolio/elevator.html#compare).
 
 ## What I learned
 Having an idea is the easy part — making it work in the real world takes patience, help, and a lot of starting over. I also learned that I'd rather buy a kit and track down a teacher than leave a small, everyday problem unsolved.
