@@ -16,9 +16,9 @@ A sensor is placed in front of the elevator door on each requested floor. When t
 ![State diagram](state-diagram.svg)
 
 ## The build
-- Arduino Uno + **ultrasonic distance sensor** + 3 LEDs (yellow / blue / red) + a stop button + a Bluetooth module
+- Arduino Uno + **ultrasonic distance sensor (HC-SR04)** + 3 LEDs (yellow / blue / red) + a stop button + a Bluetooth module
   - *(In my original submission I called the sensor a "motion sensor.")*
-- Code: [`ghost_free_elevator.ino`](ghost_free_elevator.ino) — *a reconstruction. My original 2024 sketch was lost when my laptop was reformatted, so this file re-creates the same logic. It was put together in 2026 with help from AI tools. The reconstruction uses a simple on/off sensor input to show the stop/pass logic; my actual model uses an ultrasonic distance sensor.*
+- Code: [`ghost_free_elevator.ino`](ghost_free_elevator.ino) — *a reconstruction. My original 2024 sketch was lost when my laptop was reformatted. This file re-creates what the real model does: press the button → yellow light for about 3 seconds → the ultrasonic sensor checks the distance → blue (stop) or red (pass) for about 1 second. It was put together in 2026 with help from AI tools. The pin numbers and the distance limit in the file are examples; I did not keep a record of the real ones. The Bluetooth module is not used in the reconstruction.*
 - Demo video: ▶ [Watch the demo](https://youtu.be/_DTv-Z6ttsw)
 - Original submission (Korean scan + English translation): [`original-submission.md`](original-submission.md)
 
@@ -32,7 +32,7 @@ A sensor is placed in front of the elevator door on each requested floor. When t
 Having an idea is the easy part — making it work in the real world takes patience, help, and a lot of starting over. I also learned that I'd rather buy a kit and track down a teacher than leave a small, everyday problem unsolved.
 
 ## Tech
-`Arduino` · `ultrasonic distance sensor` · `LEDs` · `digital I/O` · state-machine logic
+`Arduino` · `HC-SR04 ultrasonic distance sensor` · `LEDs` · `digital I/O` · if/else decision logic
 
 ## What's next
 I want to take this further with **drones and AI** — for example, drone footage analyzed by a model to detect objects or map a path. This elevator was where I learned that I like **turning everyday annoyances into systems**.
